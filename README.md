@@ -3,4 +3,4 @@
 3. Open the Main Scene.
 4. Press Play.
 
-by jaclyn and riyaz
+CSIT Cybersecurity Education game category for BuildingBlocs 2026 June Jam
